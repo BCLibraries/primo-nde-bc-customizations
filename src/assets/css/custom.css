@@ -73,6 +73,10 @@ nde-logo {
   ng-component:has(nde-logo-after-from-remote-0) {
     order: 2;
   }
+/* Prevent weird spacing around mobile logo */
+  .logo-background {
+      width: unset !important;
+  }
 }
 
 /* Limit the width of the header container on large screens */
