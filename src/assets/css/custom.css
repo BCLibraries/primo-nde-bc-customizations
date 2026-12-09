@@ -463,7 +463,7 @@ nde-top-bar button.advanced-search-btn-home-page {
 
     .about-image {
       text-align: center;
-      min-width: 33%;
+      min-width: 33% !important;
       img {
         object-fit: contain !important;
         width: 100% !important;
